@@ -1,0 +1,13 @@
+# dbt generated files
+olist_dbt/target/
+olist_dbt/logs/
+olist_dbt/dbt_packages/
+olist_dbt/.user.yml
+olist_dbt/profiles.yml
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.env
+# Local Power BI project caches, if used
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

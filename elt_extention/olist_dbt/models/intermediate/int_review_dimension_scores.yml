@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: int_review_dimension_scores
+    description: >
+      Latest non-null evaluation within each order and
+      experience dimension, retaining review provenance.
+
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+
+      - name: review_answer_timestamp
+        data_tests:
+          - not_null
+
+      - name: score
+        data_tests:
+          - not_null

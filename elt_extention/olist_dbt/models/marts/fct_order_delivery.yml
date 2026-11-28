@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: fct_order_delivery
+    description: >
+      Completed orders with unambiguous delivery attribution,
+      delivery outcomes and estimated customer-seller distance.
+
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+
+      - name: seller_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_sellers')
+                field: seller_id

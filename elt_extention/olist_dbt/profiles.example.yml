@@ -1,0 +1,11 @@
+olist_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GOOGLE_CLOUD_PROJECT') }}"
+      dataset: olist_dev
+      location: EU
+      threads: 2
+      priority: interactive

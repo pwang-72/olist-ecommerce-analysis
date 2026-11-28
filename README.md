@@ -12,6 +12,12 @@ This project analyzes the [Brazilian E-Commerce Public Dataset by Olist](https:/
 
 The original dataset provides an overall customer rating but no separate evaluations of products, sellers, or delivery. This project constructs these scores from review text using LLM-assisted analysis, enabling more detailed investigation of customer experience and its relationship with commercial performance.
 
+### Cloud ELT Extension
+
+The project also includes a cloud-based ELT implementation using Python, Google BigQuery, and dbt Core. The extension moves analytical dataset construction into the warehouse, introduces reusable SQL models and automated data quality tests, and supports direct consumption through Jupyter and Power BI.
+
+See the [BigQuery and dbt ELT Extension](elt_extension/README.md) for architecture, data modeling, validation, and reproduction instructions.
+
 ## Contents
 
 - [Key Findings](#key-findings)

@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: fct_order_experience
+    description: >
+      Order-level customer experience evaluations with
+      dimension-specific scores, entity attribution,
+      review provenance and lifecycle eligibility.
+
+    columns:
+      - name: order_id
+        data_tests:
+          - unique
+          - not_null
+
+      - name: order_status
+        data_tests:
+          - not_null
+
+      - name: product_attributable
+        data_tests:
+          - not_null
+
+      - name: seller_attributable
+        data_tests:
+          - not_null
+
+      - name: delivery_attributable
+        data_tests:
+          - not_null

@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: >
+      Order-level analytical dataset integrating customer
+      information, item totals and delivery metrics.
+
+    columns:
+      - name: order_id
+        data_tests:
+          - not_null
+          - unique
+          - relationships:
+              arguments:
+                to: ref('stg_orders')
+                field: order_id

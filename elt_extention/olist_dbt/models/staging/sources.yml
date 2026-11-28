@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: olist_raw
+    database: "{{ env_var('GOOGLE_CLOUD_PROJECT') }}"
+    schema: olist_raw
+
+    tables:
+      - name: orders
+      - name: customers
+      - name: order_items
+      - name: products
+
+      - name: product_category_translation
+        columns:
+          - name: product_category_name
+            data_tests:
+              - not_null
+              - unique
+              
+  - name: olist_prepared
+    database: "{{ env_var('GOOGLE_CLOUD_PROJECT') }}"
+    schema: olist_prepared
+
+    tables:
+      - name: customers_geo_processed
+      - name: sellers_geo_processed
+      - name: geo_lookup
+      - name: review_entity_attribution
+      - name: reviews_translated
+      - name: categorized_score
