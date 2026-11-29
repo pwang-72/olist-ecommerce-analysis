@@ -12,6 +12,7 @@ PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
 
 client = bigquery.Client(project=PROJECT_ID, location="EU")
 dataset = bigquery.Dataset(f"{PROJECT_ID}.{DATASET_ID}")
+dataset.location = "EU"
 client.create_dataset(dataset, exists_ok=True)
 
 tables = [

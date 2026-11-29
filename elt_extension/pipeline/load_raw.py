@@ -23,6 +23,9 @@ SOURCE_FILES = {
 }
 
 client = bigquery.Client(project=PROJECT_ID)
+dataset = bigquery.Dataset(f"{PROJECT_ID}.{DATASET_ID}")
+dataset.location = LOCATION
+client.create_dataset(dataset, exists_ok=True)
 
 for filename, table_name in SOURCE_FILES.items():
     csv_path = DATA_DIR / filename

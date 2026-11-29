@@ -93,7 +93,7 @@ The workflow assumes that the original Olist source data and the Python-prepared
 
 ### 1. Environment and warehouse setup
 
-- Configure a Google Cloud project with BigQuery enabled and billing configured.
+- Configure a Google Cloud project with billing and the BigQuery and BigQuery Storage APIs enabled.
 - Ensure that the authenticated account has the required BigQuery permissions (Data Editor, Job User, and Read Session User).
 - Use a consistent dataset location (EU in this implementation).
 - Set up the Python and dbt environment using [environment.yml](environment.yml).
@@ -126,7 +126,7 @@ Run the [validation notebook](notebooks/dbt_model_validation.ipynb) to reconcile
 
 ### 5. Consume
 
-Open the [Power BI reports](dashboard/) and configure their BigQuery connections for the target Google Cloud project before refreshing. Both reports use Import mode. The corresponding Power Query definitions are available in the [Power Query directory](dashboard/power_query/).
+Open the Power BI reports and replace the original Google Cloud project ID in the Power Query connection settings and native SQL queries with the target project ID before refreshing. Both reports use Import mode. The corresponding Power Query definitions are available in the [Power Query directory](dashboard/power_query/).
 
 
 
