@@ -90,6 +90,7 @@ The report presents Product, Seller, and Delivery score distributions alongside 
 
 *Customer Experience.*
 
+The interactive report previews use the original Python-based analytical datasets. The BigQuery/dbt extension reproduces the reporting functionality using cloud-based data models while preserving the original semantic calculation logic.
 ## Data and Methodology
 
 ### Data Sources and Relationships
